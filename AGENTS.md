@@ -82,6 +82,6 @@ swift package clean --scratch-path /tmp/asc-build
 ```
 
 ## Testing (MANDATORY)
-`swift test --scratch-path /tmp/asc-build`
+Run the tests after every code change with the `xcode-test` skill. It runs every test scheme on every platform the project supports.
 
 Tests must never call the live APIs (App Store Connect, Apple Ads or `appleid.apple.com`) or download Apple's spec or documentation. Use fixtures, a temporary cache directory, and a local address that refuses connections (e.g. `http://127.0.0.1:9`) to exercise download failures.
